@@ -1,0 +1,642 @@
+:root {
+    --bg: #F0FFFF;
+    --body: #191970CC;
+    --head: #696969;
+    --link: #663399;
+    --hover: #00BFFF;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg);
+    font-family: 'Rubik', Arial, sans-serif;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+header {
+    background-color: var(--body);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    /* Spaces logo and links */
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+    /* lets the links drop to a new line on phones */
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+    min-width: 0;
+}
+
+.logo img{ 
+    height: 50px; 
+    width: auto; 
+    display: block; 
+}
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav {
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    /* Spaceslinks */
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+    /*spaces the links appropriately*/
+}
+
+nav ul a {
+    color: white;
+    /*colors the link text*/
+    padding: 8px 12px;
+    text-decoration: none;
+}
+
+nav ul a:hover {
+    background-color: var(--hover);
+    color: black;
+    /* changes color when you hover */
+}
+
+nav ul a.active {
+    color: white;
+    background-color: var(--link);
+}
+
+/*hamburger menu code*/
+.menu-button {
+    display: none;
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 30px;
+    margin-left: auto;
+}
+
+/* main body section*/
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: var(--body);
+    background-image: url("../images/homepenguins.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 0 0 20px 0;
+    color: var(--link);
+    text-shadow: 2px 2px 4px var(--head);
+}
+
+.hero p {
+    font-size: 20px;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    color: white;
+    /* auto centers the paragraph */
+    text-shadow: 3px 3px 6px black;
+}
+
+/*links at bottom of home page*/
+.button {
+    display: inline-block;
+    padding: 12px 24px;
+    margin: 5px;
+    background-color: var(--hover);
+    color: black;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.intro {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 80px 20px 40px 20px;
+    text-align: center;
+}
+
+.intro h2 {
+    font-size: 36px;
+    margin-top: 0;
+    color: var(--head);
+}
+
+.intro p {
+    font-size: 22px;
+}
+
+.cards {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 20px 80px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    /* cards drop to the next line on small screens */
+    gap: 25px;
+    justify-content: center;
+}
+
+.card {
+    background-color: white;
+    width: 320px;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+footer{
+    background-color: var(--body);
+    color: white;
+    margin-top: 40px;
+}
+
+.footer-content{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.footer-content ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 30px;
+    font-size: 20px;
+}
+
+.footer-social{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0 20px 25px 20px;
+}
+
+footer a{
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover{
+    color: white;
+    background-color: var(--link);
+}
+
+.footer-bottom{
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 15px 20px;
+    text-align: center;
+}
+
+.footer-bottom p{
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+.footer-button {
+    display: inline-block;
+    padding: 12px 24px;
+    margin: 5px;
+    background-color: var(--hover);
+    color: black;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.footer-button:hover{ 
+    color: white; 
+    background-color: var(--link); 
+}
+
+/*about page css*/
+.about-header{
+    background-color: var(--hover);
+    color: black;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.about-header h1{
+    font-size: 48px;
+    margin: 0 0 10px 0;
+}
+
+.about-header p{
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 20px;
+}
+
+.header-img{
+    width: 140px;
+    height: auto;
+    border-radius: 6px;
+}
+
+.header-img-left{
+    float: left;
+    margin:  10px;
+}
+
+.header-img-right{
+    float: right;
+    margin: 10px;
+}
+
+/*about page table css*/
+.table-wrap{
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+th {
+    background-color: var(--body);
+    color: white;
+    text-align: left;
+    padding: 12px 15px;
+}
+
+th h2{
+    text-align: center;
+    border: solid black;
+    font-size: 36px;
+    padding: 10px;
+    margin: 0;
+}
+
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #dddddd;
+}
+
+/* every second row gets a light color so it is easier to read */
+tr:nth-child(even) td {
+    background-color: var(--bg);
+}
+
+table a{
+    color: inherit;
+    text-decoration: none;
+}
+
+table a:hover{
+    color: var(--link);
+}
+
+/*gallery page css*/
+
+.gallery-header{
+    background-color: var(--hover);
+    color: black;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.gallery-header h1{
+    font-size: 48px;
+    margin: 0 0 10px 0;
+}
+
+.gallery-header p{
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 18px;
+}
+
+.gallery{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.gallery figure{
+    flex: 1 1 200px;
+    max-width: 260px;
+    margin: 0;
+}
+
+.gallery a{
+    display: block;
+}
+/*configures the photo into a uniform size*/
+.gallery img{
+    display: block;
+    width: 100%;
+    border-radius: 6px;
+    border: solid black;
+}
+/*centers and spaces the words under the photos*/
+.gallery figcaption{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-top: 6px;
+    text-align: center;
+}
+
+.gallery .author{
+    color: var(--body);
+    font-style: italic;
+}
+
+/*media page css*/
+.media-header{
+    background-color: var(--hover);
+    color: black;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.media-header h1{
+    font-size: 48px;
+    margin: 0 0 10px 0;
+}
+
+.media-header p{
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 20px;
+}
+video{
+    max-width: 800px;
+    margin: 0 auto;
+    display: block;
+    width: 100%;
+    height: auto;
+    border: solid 4px;
+    border-radius: 2px;
+    padding: 0;
+}
+
+.video figcaption{
+    margin-top: 8px;
+    text-align: center;
+}
+
+.video,
+.video figure { display: flow-root; }
+
+.side-img {
+    width: 220px;
+    border-radius: 8px;
+}
+
+.side-img-left {
+    float: left;
+    margin: 2vw 2vw ;
+    border: solid 4px;
+}
+
+.side-img-right {
+    float: right;
+    margin: 2vw 2vw ;
+    border: solid 4px;
+}
+
+/*contact page css*/
+.contact-header{
+    background-color: var(--hover);
+    color: black;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.contact-header h1{
+    font-size: 48px;
+    margin: 0 0 10px 0;
+}
+
+.contact-header p{
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 20px;
+}
+
+form{
+    padding: 10px 40px;
+}
+
+form h2{
+    text-align: center;
+    font-size: 18px;
+}
+
+form p { margin: 0 0 16px; }
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #000000;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+fieldset {
+  border: 1px solid #000000;
+  border-radius: 6px;
+  padding: 12px 14px;
+}
+
+fieldset label { display: block; font-weight: normal; margin: 4px 0; 
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 3px solid #002df4;
+  outline-offset: 2px;
+}
+
+.hint { display: block; color: #595959; font-size: 0.9em; }
+
+button[type="submit"] { background: #0b3d91; color: #ffffff; }
+button[type="reset"]  { background: #dfdfdf; color: #1a1a1a; }
+
+/*applying font to all categories not in body assisted by claude ai*/
+
+button, input, textarea { font-family: inherit; }
+
+/*viewport media css section*/
+@media (max-width: 600px) {
+    /* show the hamburger button */
+    .menu-button {
+        display: block;
+    }
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+    /*Help with claude ai*/
+    /* when JavaScript adds "open", show the links */
+    nav ul.open {
+        display: flex;
+    }
+    .hero h1 {
+        font-size: 32px;
+    }
+    /*css for images on about page makes them fit on mobile devices*/
+    .header-img {
+        float: none;
+        display: block;
+        margin: 0 auto 10px;
+        width: 120px;
+    }
+    /*makes menu not clip out on right side*/
+    .title{
+        font-size: 18px;
+    }
+    nav{
+        flex: 1 1 100%;
+        padding: 0px;
+    }
+    nav ul{
+        gap: 4px;
+    }
+    nav ul.open{
+        padding: 12px 0 5px 0;
+    }
+    nav ul a{
+        display: block;}
+    
+}
+
+@media (min-width: 900px) {
+    nav {
+        padding: 20px 60px;
+    }
+    nav ul {
+        gap: 30px;
+    }
+    .hero {
+        padding: 140px 40px;
+    }
+    .hero h1 {
+        font-size: 64px;
+    }
+    .hero p {
+        font-size: 22px;
+        max-width: 700px;
+    }
+}
+
+@media (min-width: 1200px) {
+    nav {
+        padding: 20px 120px;
+    }
+    nav ul a {
+        font-size: 18px;
+    }
+    .hero {
+        padding: 180px 40px;
+    }
+    .hero h1 {
+        font-size: 80px;
+    }
+    .hero p {
+        font-size: 24px;
+        max-width: 800px;
+    }
+    .button {
+        padding: 16px 32px;
+        /* bigger buttons */
+        font-size: 18px;
+    }
+    .gallery figure {
+        flex: 0 0 15%;
+        max-width: none;
+    }
+}
+
+/*media page css for smaller screen to keep images side by side and below video assisted by claude ai*/
+@media (max-width: 1100px) {
+    .video {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .video figure {
+        order: -1;
+        flex: 1 1 100%;
+    }
+
+    .side-img {
+        float: none;
+        width: 45%;
+        max-width: 200px;
+        margin: 0;
+    }
+}
+
+/*footer button orientation for smaller screens*/
+
+@media (max-width: 799px) {
+    .footer-content ul {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .footer-button {
+        display: block;
+        margin: 0;
+        text-align: center;
+    }
+}

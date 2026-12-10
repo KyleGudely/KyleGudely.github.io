@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel=stylesheet href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- nav bar with working links-->
+    <header>
+        <a class="brand" href="index.html">
+            <span class="logo"><img src="images/pinhgo.png" alt="Pingu the penguin logo. By: Alana Francisco"></span>
+            <span class="title">Penguins of the world</span>
+        </a>
+
+        <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+        <nav>
+            <ul id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a class="active" href="gallery.html">Gallery</a></li>
+                <li><a href="media.html">Media</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="gallery-header">
+        <h1>Penguin Gallery</h1>
+        <p>The main differences between the different species of penguins is their appearance.
+            The neck color, face color and features on the head distinguish what type of penguin is which.
+        </p>
+        <br>
+        <p>They have evolved over millennia and adapted to their environments making each species
+            unique.
+            Below is all 18 different species and what they look like, typical adult size, and weight.
+            Feel free to click on the image to find out where they originate from.
+        </p>
+    </section>
+    <section class="gallery">
+        <figure id="gallery-1">
+            <a href="about.html#penguin-1">
+                <img src="images/emperor-penguin.jpg" alt="Emperor Penguin family by Ian Duffy">
+            </a>
+            <figcaption>
+                <strong>Emperor Penguin</strong>
+                <span>Height: ~45 in</span>
+                <span>Weight: ~50-100 lb</span>
+                <span class="author">Image by: Ian Duffy</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-2">
+            <a href="about.html#penguin-2">
+                <img src="images/king-penguin.jpg" alt="King Penguin by Andrew Shiva">
+            </a>
+            <figcaption>
+                <strong>King Penguin</strong>
+                <span>Height: ~35 in</span>
+                <span>Weight: ~24-35 lb</span>
+                <span class="author">Image by: Andrew Shiva</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-3">
+            <a href="about.html#penguin-3">
+                <img src="images/adelie-penguin.jpg" alt="Adélie Penguin by Godot13">
+            </a>
+            <figcaption>
+                <strong>Adélie Penguin</strong>
+                <span>Height: ~28 in</span>
+                <span>Weight: ~9-11 lb</span>
+                <span class="author">Image by: Godot13</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-4">
+            <a href="about.html#penguin-4">
+                <img src="images/chinstrap-penguin.jpg" alt="Chinstrap Penguin by Klein and Hubert">
+            </a>
+            <figcaption>
+                <strong>Chinstrap Penguin</strong>
+                <span>Height: ~28 in</span>
+                <span>Weight: ~8-11 lb</span>
+                <span class="author">Image by: Klein and Hubert</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-5">
+            <a href="about.html#penguin-5">
+                <img src="images/gentoo-penguin.jpg" alt="Gentoo Penguin by Andrew Shiva">
+            </a>
+            <figcaption>
+                <strong>Gentoo Penguin</strong>
+                <span>Height: ~31 in</span>
+                <span>Weight: ~11-18 lb</span>
+                <span class="author">Image by: Andrew Shiva</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-6">
+            <a href="about.html#penguin-6">
+                <img src="images/macaroni-penguin.jpg" alt="Macaroni Penguin by Jon Cornforth">
+            </a>
+            <figcaption>
+                <strong>Macaroni Penguin</strong>
+                <span>Height: ~28 in</span>
+                <span>Weight: ~9-13 lb</span>
+                <span class="author">Image by: Jon Cornforth</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-7">
+            <a href="about.html#penguin-7">
+                <img src="images/southern-rockhopper-penguin.jpg" alt="Southern Rockhopper Penguin by Andrew Shiva">
+            </a>
+            <figcaption>
+                <strong>Southern Rockhopper Penguin</strong>
+                <span>Height: ~22 in</span>
+                <span>Weight: ~5.5-7.5 lb</span>
+                <span class="author">Image by: Andrew Shiva</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-8">
+            <a href="about.html#penguin-8">
+                <img src="images/northern-rockhopper-penguin.jpg" alt="Northern Rockhopper Penguin by Arjan Haverkamp">
+            </a>
+            <figcaption>
+                <strong>Northern Rockhopper Penguin</strong>
+                <span>Height: ~22 in</span>
+                <span>Weight: ~5.5-7.5 lb</span>
+                <span class="author">Image by: Arjan Haverkamp</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-9">
+            <a href="about.html#penguin-9">
+                <img src="images/royal-penguin.jpg" alt="Royal Penguin by M. Murphy">
+            </a>
+            <figcaption>
+                <strong>Royal Penguin</strong>
+                <span>Height: ~28 in</span>
+                <span>Weight: ~9-13 lb</span>
+                <span class="author">Image by: M. Murphy</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-10">
+            <a href="about.html#penguin-10">
+                <img src="images/erect-crested-penguin.jpg" alt="Erect-crested Penguin by Alan Tennyson">
+            </a>
+            <figcaption>
+                <strong>Erect-crested Penguin</strong>
+                <span>Height: ~24 in</span>
+                <span>Weight: ~9-13 lb</span>
+                <span class="author">Image by: Alan Tennyson</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-11">
+            <a href="about.html#penguin-11">
+                <img src="images/fiordland-penguin.jpg" alt="Fiordland Penguin by Otto Plantema">
+            </a>
+            <figcaption>
+                <strong>Fiordland Penguin</strong>
+                <span>Height: ~24 in</span>
+                <span>Weight: ~8-9 lb</span>
+                <span class="author">Image by: Otto Plantema</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-12">
+            <a href="about.html#penguin-12">
+                <img src="images/snares-penguin.jpg" alt="Snares Penguin by Alan Tennyson">
+            </a>
+            <figcaption>
+                <strong>Snares Penguin</strong>
+                <span>Height: ~22 in</span>
+                <span>Weight: ~5.5-7.5 lb</span>
+                <span class="author">Image by: Alan Tennyson</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-13">
+            <a href="about.html#penguin-13">
+                <img src="images/yellow-eyed-penguin.jpg" alt="Yellow-eyed Penguin by Christian Mehlführer">
+            </a>
+            <figcaption>
+                <strong>Yellow-eyed Penguin</strong>
+                <span>Height: ~26 in</span>
+                <span>Weight: ~11-18 lb</span>
+                <span class="author">Image by: Christian Mehlführer</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-14">
+            <a href="about.html#penguin-14">
+                <img src="images/little-penguin.jpg" alt="Little Penguin by JJ Harrison">
+            </a>
+            <figcaption>
+                <strong>Little Penguin</strong>
+                <span>Height: ~13 in</span>
+                <span>Weight: ~2-3 lb</span>
+                <span class="author">Image by: JJ Harrison</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-15">
+            <a href="about.html#penguin-15">
+                <img src="images/african-penguin.jpg" alt="African Penguin by Matti Blue">
+            </a>
+            <figcaption>
+                <strong>African Penguin</strong>
+                <span>Height: ~26 in</span>
+                <span>Weight: ~5.5-7.5 lb</span>
+                <span class="author">Image by: Matti Blue</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-16">
+            <a href="about.html#penguin-16">
+                <img src="images/humboldt-penguin.jpg" alt="Humboldt Penguin by Thomas Tolkien">
+            </a>
+            <figcaption>
+                <strong>Humboldt Penguin</strong>
+                <span>Height: ~26 in</span>
+                <span>Weight: ~9-11 lb</span>
+                <span class="author">Image by: Thomas Tolkien</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-17">
+            <a href="about.html#penguin-17">
+                <img src="images/magellanic-penguin.jpg" alt="Magellanic Penguin by Polinova">
+            </a>
+            <figcaption>
+                <strong>Magellanic Penguin</strong>
+                <span>Height: ~28 in</span>
+                <span>Weight: ~8-13 lb</span>
+                <span class="author">Image by: Polinova</span>
+            </figcaption>
+        </figure>
+        <figure id="gallery-18">
+            <a href="about.html#penguin-18">
+                <img src="images/galapagos-penguin.jpg" alt="Galápagos Penguin by Ingvild Riska">
+            </a>
+            <figcaption>
+                <strong>Galápagos Penguin</strong>
+                <span>Height: ~20 in</span>
+                <span>Weight: ~4.5-5.5 lb</span>
+                <span class="author">Image by: Ingvild Riska</span>
+            </figcaption>
+        </figure>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <ul>
+                <li><a class="footer-button" href="index.html">Home</a></li>
+                <li><a class="footer-button" href="about.html">About</a></li>
+                <li><a class="footer-button" href="gallery.html">Gallery</a></li>
+                <li><a class="footer-button" href="media.html">Media</a></li>
+                <li><a class="footer-button" href="contact.html">Contact</a></li>
+            </ul>
+
+        </div>
+
+        <ul class="footer-social">
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://x.com/" target="_blank" rel="noopener">X</a></li>
+        </ul>
+
+        <div class="footer-bottom">
+            <p> &copy; 2026 Penguins of the world. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!--Helped by claude ai to get the hamburger button script working (needed on bottom)-->
+    <script>
+        function toggleMenu() {
+            document.getElementById("menu").classList.toggle("open");
+        }
+    </script>
+</body>
+
+</html>

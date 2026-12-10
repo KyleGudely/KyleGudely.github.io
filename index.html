@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel=stylesheet href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- nav bar with working links-->
+    <header>
+        <a class="brand" href="index.html">
+            <span class="logo"><img src="images/pinhgo.png" alt="Pingu the penguin logo. By: Kyle Gudely"></span>
+            <span class="title">Penguins of the world</span>
+        </a>
+
+        <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+        <nav>
+            <ul id="menu">
+                <li><a class="active" href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="media.html">Media</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>The Amazing Flightless Bird.</h1>
+        <p>Meet the 18 uniquely different species of penguins worldwide from Australia to Antarctica all in one website.
+        </p>
+        <a class="button" href="gallery.html">Browse our photos</a>
+        <a class="button" href="contact.html">Contact us!</a>
+    </section>
+
+    <section class="intro">
+        <h2>Welcome to the World of Penguins</h2>
+        <p>Penguins are one of the most elusive animal species on the planet. They live in all types of climates
+            and have adapted to their environment over millennia. From some of the warmest places on Earth,
+            from the icy shores of Antarctica to the beaches of Australia and South Africa.
+            This website is a guide to all 18 species. Look through photos, watch videos and learn what makes each
+            penguin special.
+        </p>
+    </section>
+
+    <section class="cards">
+
+        <div class="card">
+            <img src="images/camera.jpg" alt="Camera icon By:Lentochka" height="50" width="50">
+            <h3>Photo Gallery</h3>
+            <p>See all 18 species up close in our collection of penguin photos.</p>
+            <a href="gallery.html">Open the gallery</a>
+        </div>
+
+        <div class="card">
+            <img src="images/videoicon.png" alt="Video icon By:Prosymbols" height="50" width="50">
+            <h3>Videos and Media</h3>
+            <p>Watch penguins waddle, swim and slide across the ice.</p>
+            <a href="media.html">Watch now</a>
+        </div>
+
+        <div class="card">
+            <img src="images/rockpengu.png" alt="Rock hopper penguin icon By: Kyle Gudely" height="50" width="50">
+            <h3>About the Penguins</h3>
+            <p>Learn where penguins live, what they eat and why they matter.</p>
+            <a href="about.html">Read more</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <ul>
+                <li><a class="footer-button" href="index.html">Home</a></li>
+                <li><a class="footer-button" href="about.html">About</a></li>
+                <li><a class="footer-button" href="gallery.html">Gallery</a></li>
+                <li><a class="footer-button" href="media.html">Media</a></li>
+                <li><a class="footer-button" href="contact.html">Contact</a></li>
+            </ul>
+
+        </div>
+
+        <ul class="footer-social">
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://x.com/" target="_blank" rel="noopener">X</a></li>
+        </ul>
+
+        <div class="footer-bottom">
+            <p> &copy; 2026 Penguins of the world. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!--Helped by claude ai to get the hamburger button script working (needed on bottom)-->
+    <script>
+        function toggleMenu() {
+            document.getElementById("menu").classList.toggle("open");
+        }
+    </script>
+</body>
+
+</html>

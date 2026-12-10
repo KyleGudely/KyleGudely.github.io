@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel=stylesheet href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- nav bar with working links-->
+    <header>
+        <a class="brand" href="index.html">
+            <span class="logo"><img src="images/pinhgo.png" alt="Pingu the penguin logo. By: Alana Francisco"></span>
+            <span class="title">Penguins of the world</span>
+        </a>
+
+        <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+        <nav>
+            <ul id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="media.html">Media</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="about-header">
+        <img class="header-img header-img-left" src="images/about-left.jpeg" alt="ai generated baby penguin on some rocks">
+        <img class="header-img header-img-right" src="images/about-right.jpeg" alt="Adult and baby king penguin standing next to each other ai modified">
+
+        <h1>Outlining the 18 Penguin Species</h1>
+        <p>Every penguin lives south of the equator. Here is each species, their origin and the average adult size.
+            Click on the name of the penguin to see an image!</p>
+    </section>
+
+    <section>
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th colspan="4">
+                        <h2>The Penguin List</h2>
+                    </th>
+                </tr>
+                <tr>
+                    <th>#</th>
+                    <th>Penguin Name</th>
+                    <th>Scientific Names</th>
+                    <th>Origin</th>
+                </tr>
+                <tr id="penguin-1">
+                    <td>1</td>
+                    <td><a href="gallery.html#gallery-1">Emperor Penguin</a></td>
+                    <td>Aptenodytes Forsteri</td>
+                    <td>Antarctica</td>
+                </tr>
+                <tr id="penguin-2">
+                    <td>2</td>
+                    <td><a href="gallery.html#gallery-2">King Penguin</a></td>
+                    <td>Aptenodytes Patagonicus</td>
+                    <td>Subantarctic Islands north of Antarctica</td>
+                </tr>
+                <tr id="penguin-3">
+                    <td>3</td>
+                    <td><a href="gallery.html#gallery-3">Adélie Penguin</a></td>
+                    <td>Pygoscelis Adeliae</td>
+                    <td>Antarctica</td>
+                </tr>
+                <tr id="penguin-4">
+                    <td>4</td>
+                    <td><a href="gallery.html#gallery-4">Chinstrap Penguin</a></td>
+                    <td>Pygoscelis Antarcticus</td>
+                    <td>Antarctica</td>
+                </tr>
+                <tr id="penguin-5">
+                    <td>5</td>
+                    <td><a href="gallery.html#gallery-5">Gentoo Penguin</a></td>
+                    <td>Pygoscelis Papua</td>
+                    <td>Antarctica</td>
+                </tr>
+                <tr id="penguin-6">
+                    <td>6</td>
+                    <td><a href="gallery.html#gallery-6">Macaroni Penguin</a></td>
+                    <td>Eudyptes Chrysolophus</td>
+                    <td>Subantarctic islands north of Antarctica</td>
+                </tr>
+                <tr id="penguin-7">
+                    <td>7</td>
+                    <td><a href="gallery.html#gallery-7">Southern Rockhopper Penguin</a></td>
+                    <td>Eudyptes Chrysocome</td>
+                    <td>South America, Falkland Islands</td>
+                </tr>
+                <tr id="penguin-8">
+                    <td>8</td>
+                    <td><a href="gallery.html#gallery-8">Northern Rockhopper Penguin</a></td>
+                    <td>Eudyptes Moseleyi</td>
+                    <td>Subantarctic islands north of Antarctica</td>
+                </tr>
+                <tr id="penguin-9">
+                    <td>9</td>
+                    <td><a href="gallery.html#gallery-9">Royal Penguin</a></td>
+                    <td>Eudyptes Schlegeli</td>
+                    <td>Macquarie Island (Australia)</td>
+                </tr>
+                <tr id="penguin-10">
+                    <td>10</td>
+                    <td><a href="gallery.html#gallery-10">Erect-crested Penguin</a></td>
+                    <td>Eudyptes Sclateri</td>
+                    <td>Antipodes Islands and Bounty Islands (New Zealand)</td>
+                </tr>
+                <tr id="penguin-11">
+                    <td>11</td>
+                    <td><a href="gallery.html#gallery-11">Fiordland Penguin</a></td>
+                    <td>Eudyptes Pachyrhynchus</td>
+                    <td>New Zealand</td>
+                </tr>
+                <tr id="penguin-12">
+                    <td>12</td>
+                    <td><a href="gallery.html#gallery-12">Snares Penguin</a></td>
+                    <td>Eudyptes Robustus</td>
+                    <td>New Zealand</td>
+                </tr>
+                <tr id="penguin-13">
+                    <td>13</td>
+                    <td><a href="gallery.html#gallery-13">Yellow-eyed Penguin</a></td>
+                    <td>Megadyptes Antipodes</td>
+                    <td>New Zealand</td>
+                </tr>
+                <tr id="penguin-14">
+                    <td>14</td>
+                    <td><a href="gallery.html#gallery-14">Little Penguin</a></td>
+                    <td>Eudyptula Minor</td>
+                    <td>Australia and New Zealand</td>
+                </tr>
+                <tr id="penguin-15">
+                    <td>15</td>
+                    <td><a href="gallery.html#gallery-15">African Penguin</a></td>
+                    <td>Spheniscus Demersus</td>
+                    <td>South Africa and Namibia</td>
+                </tr>
+                <tr id="penguin-16">
+                    <td>16</td>
+                    <td><a href="gallery.html#gallery-16">Humboldt Penguin</a></td>
+                    <td>Spheniscus Humboldti</td>
+                    <td>Peru and Chile</td>
+                </tr>
+                <tr id="penguin-17">
+                    <td>17</td>
+                    <td><a href="gallery.html#gallery-17">Magellanic Penguin</a></td>
+                    <td>Spheniscus Magellanicus</td>
+                    <td>Argentina, Chile, and the Falkland Islands</td>
+                </tr>
+                <tr id="penguin-18">
+                    <td>18</td>
+                    <td><a href="gallery.html#gallery-18">Galápagos Penguin</a></td>
+                    <td>Spheniscus Mendiculus</td>
+                    <td>Galápagos Islands (Ecuador)</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <ul>
+                <li><a class="footer-button" href="index.html">Home</a></li>
+                <li><a class="footer-button" href="about.html">About</a></li>
+                <li><a class="footer-button" href="gallery.html">Gallery</a></li>
+                <li><a class="footer-button" href="media.html">Media</a></li>
+                <li><a class="footer-button" href="contact.html">Contact</a></li>
+            </ul>
+
+        </div>
+
+        <ul class="footer-social">
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://x.com/" target="_blank" rel="noopener">X</a></li>
+        </ul>
+
+        <div class="footer-bottom">
+            <p> &copy; 2026 Penguins of the world. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!--Helped by claude ai to get the hamburger button script working (needed on bottom)-->
+    <script>
+        function toggleMenu() {
+            document.getElementById("menu").classList.toggle("open");
+        }
+    </script>
+</body>
+
+</html>
