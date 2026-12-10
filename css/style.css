@@ -1,6 +1,12 @@
+/* AI assistance: Claude (Anthropic) helped with parts of the layout, responsive and mobile menu, gallery, media page, and footer CSS */
+/*Code marked 'claude ai' was written by Claude and adapted and typed by me. Everything else I wrote myself: 
+-Inspiration means I took some design inspiration from a model I had claude ai make me
+-Recommendations means that claude recommended I change some things around to help readability and improve layout
+-Helped/Assistance means I was stuck and something was not working how I wanted so I asked claude ai to show me an example code*/
 :root {
     --bg: #F0FFFF;
     --body: #191970CC;
+    /*recommendations by claude ai for contrast The CC at the end changes the opacity recommended by a former professor*/
     --head: #696969;
     --link: #663399;
     --hover: #00BFFF;
@@ -12,7 +18,7 @@ body {
     font-family: 'Rubik', Arial, sans-serif;
 }
 
-*{
+* {
     box-sizing: border-box;
 }
 
@@ -37,10 +43,11 @@ header {
     min-width: 0;
 }
 
-.logo img{ 
-    height: 50px; 
-    width: auto; 
-    display: block; 
+.logo img {
+    /*tweak recommendations by claude ai*/
+    height: 50px;
+    width: auto;
+    display: block;
 }
 
 .title {
@@ -52,7 +59,7 @@ nav {
     padding: 15px 30px;
     display: flex;
     justify-content: space-between;
-    /* Spaceslinks */
+    /* Spaces links */
     align-items: center;
 }
 
@@ -74,6 +81,7 @@ nav ul a {
 
 nav ul a:hover {
     background-color: var(--hover);
+    /*tweak recommendations by claude ai*/
     color: black;
     /* changes color when you hover */
 }
@@ -83,7 +91,7 @@ nav ul a.active {
     background-color: var(--link);
 }
 
-/*hamburger menu code*/
+/*hamburger menu code tweaked by claude ai*/
 .menu-button {
     display: none;
     background-color: transparent;
@@ -99,10 +107,11 @@ nav ul a.active {
     padding: 100px 20px;
     background-color: var(--body);
     background-image: url("../images/homepenguins.jpg");
+    /*tweak recommendations by claude ai because its a nested image*/
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
-    
+
 }
 
 .hero h1 {
@@ -127,6 +136,7 @@ nav ul a.active {
     padding: 12px 24px;
     margin: 5px;
     background-color: var(--hover);
+    /*recommendations by claude ai for contrast*/
     color: black;
     text-decoration: none;
     border-radius: 6px;
@@ -170,13 +180,14 @@ nav ul a.active {
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
 
-footer{
+footer {
     background-color: var(--body);
     color: white;
     margin-top: 40px;
 }
 
-.footer-content{
+.footer-content {
+    /*inspired by claude ai*/
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -186,7 +197,7 @@ footer{
     padding: 30px 20px;
 }
 
-.footer-content ul{
+.footer-content ul {
     list-style: none;
     margin: 0;
     padding: 0;
@@ -195,7 +206,8 @@ footer{
     font-size: 20px;
 }
 
-.footer-social{
+.footer-social {
+    /*inspired by claude ai*/
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -205,23 +217,25 @@ footer{
     padding: 0 20px 25px 20px;
 }
 
-footer a{
+footer a {
     color: white;
     text-decoration: none;
 }
 
-footer a:hover{
+footer a:hover {
     color: white;
     background-color: var(--link);
+    /*tweak recommendations by claude ai*/
 }
 
-.footer-bottom{
+.footer-bottom {
+    /*inspired by claude ai*/
     border-top: 1px solid rgba(255, 255, 255, 0.3);
     padding: 15px 20px;
     text-align: center;
 }
 
-.footer-bottom p{
+.footer-bottom p {
     margin: 4px 0;
     font-size: 14px;
 }
@@ -231,55 +245,64 @@ footer a:hover{
     padding: 12px 24px;
     margin: 5px;
     background-color: var(--hover);
+    /*recommendations by claude ai for contrast*/
     color: black;
     text-decoration: none;
     border-radius: 6px;
     font-weight: bold;
 }
 
-.footer-button:hover{ 
-    color: white; 
-    background-color: var(--link); 
+.footer-button:hover {
+    color: white;
+    background-color: var(--link);
+    /*tweak recommendations by claude ai*/
 }
 
 /*about page css*/
-.about-header{
+.about-header {
     background-color: var(--hover);
     color: black;
     text-align: center;
     padding: 70px 20px;
 }
 
-.about-header h1{
+.about-header h1 {
     font-size: 48px;
     margin: 0 0 10px 0;
 }
 
-.about-header p{
+.about-header p {
     max-width: 700px;
     margin: 0 auto;
     font-size: 20px;
 }
 
-.header-img{
-    width: 140px;
+.header-img {
+    /*inspiration by claude ai*/
+    width: 150px;
     height: auto;
     border-radius: 6px;
 }
 
-.header-img-left{
+.header-img-left {
+    /*helped by claude ai*/
     float: left;
-    margin:  10px;
+    margin: 10px;
 }
 
-.header-img-right{
+.header-img-right {
+    /*helped by claude ai*/
     float: right;
     margin: 10px;
 }
 
 /*about page table css*/
-.table-wrap{
+.table-wrap {/*recommendation by claude ai*/
     overflow-x: auto;
+}
+
+.table-wrap p {
+    text-align: center;
 }
 
 table {
@@ -296,12 +319,13 @@ th {
     padding: 12px 15px;
 }
 
-th h2{
+th h2 {
     text-align: center;
     border: solid black;
     font-size: 36px;
     padding: 10px;
     margin: 0;
+    /*recommendations by claude ai*/
 }
 
 td {
@@ -314,36 +338,46 @@ tr:nth-child(even) td {
     background-color: var(--bg);
 }
 
-table a{
+table a {
     color: inherit;
+    /*tweak recommendations by claude ai*/
     text-decoration: none;
 }
 
-table a:hover{
+table a:hover {
     color: var(--link);
+    /*tweak recommendations by claude ai*/
 }
 
 /*gallery page css*/
 
-.gallery-header{
+.gallery-header {
     background-color: var(--hover);
     color: black;
     text-align: center;
     padding: 30px 20px;
 }
 
-.gallery-header h1{
+.gallery-header h1 {
     font-size: 48px;
     margin: 0 0 10px 0;
 }
 
-.gallery-header p{
+.gallery h2 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gallery-header p {
     max-width: 700px;
     margin: 0 auto;
     font-size: 18px;
 }
 
-.gallery{
+/*claude ai helped with general layout inspiration and recommendations*/
+.gallery {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -353,24 +387,28 @@ table a:hover{
     padding: 20px;
 }
 
-.gallery figure{
+/*claude ai helped with general layout inspiration and recommendations*/
+.gallery figure {
     flex: 1 1 200px;
     max-width: 260px;
     margin: 0;
 }
 
-.gallery a{
+.gallery a {
     display: block;
 }
+
 /*configures the photo into a uniform size*/
-.gallery img{
+.gallery img {
     display: block;
     width: 100%;
     border-radius: 6px;
     border: solid black;
 }
+
+/*claude ai helped with general layout inspiration and recommendations*/
 /*centers and spaces the words under the photos*/
-.gallery figcaption{
+.gallery figcaption {
     display: flex;
     flex-direction: column;
     gap: 2px;
@@ -378,30 +416,32 @@ table a:hover{
     text-align: center;
 }
 
-.gallery .author{
+.gallery .author {
     color: var(--body);
     font-style: italic;
 }
 
 /*media page css*/
-.media-header{
+.media-header {
     background-color: var(--hover);
     color: black;
     text-align: center;
     padding: 30px 20px;
 }
 
-.media-header h1{
+.media-header h1 {
     font-size: 48px;
     margin: 0 0 10px 0;
 }
 
-.media-header p{
+.media-header p {
     max-width: 700px;
     margin: 0 auto;
     font-size: 20px;
 }
-video{
+
+/*inspiration from claude ai*/
+video {
     max-width: 800px;
     margin: 0 auto;
     display: block;
@@ -412,65 +452,72 @@ video{
     padding: 0;
 }
 
-.video figcaption{
+.video figcaption {
     margin-top: 8px;
     text-align: center;
 }
 
+/*claude ai helped formatting this correctly*/
 .video,
-.video figure { display: flow-root; }
+.video figure {
+    display: flow-root;
+}
 
 .side-img {
     width: 220px;
     border-radius: 8px;
 }
 
+/*claude ai helped formatting this correctly*/
 .side-img-left {
     float: left;
-    margin: 2vw 2vw ;
+    margin: 2vw 2vw;
     border: solid 4px;
 }
 
+/*claude ai helped formatting this correctly*/
 .side-img-right {
     float: right;
-    margin: 2vw 2vw ;
+    margin: 2vw 2vw;
     border: solid 4px;
 }
 
 /*contact page css*/
-.contact-header{
+.contact-header {
     background-color: var(--hover);
     color: black;
     text-align: center;
     padding: 30px 20px;
 }
 
-.contact-header h1{
+.contact-header h1 {
     font-size: 48px;
     margin: 0 0 10px 0;
 }
 
-.contact-header p{
+.contact-header p {
     max-width: 700px;
     margin: 0 auto;
     font-size: 20px;
 }
 
-form{
+form {
     padding: 10px 40px;
 }
 
-form h2{
+form h2 {
     text-align: center;
     font-size: 18px;
 }
 
-form p { margin: 0 0 16px; }
+form p {
+    margin: 0 0 16px;
+}
 
 label {
-  display: block;
-  font-weight: bold;
-  margin-bottom: 4px;
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
 }
 
 input[type="text"],
@@ -478,96 +525,130 @@ input[type="email"],
 input[type="tel"],
 
 textarea {
-  width: 100%;
-  padding: 10px;
-  border: 1px solid #000000;
-  border-radius: 6px;
-  box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 6px;
+    box-sizing: border-box;
 }
 
 fieldset {
-  border: 1px solid #000000;
-  border-radius: 6px;
-  padding: 12px 14px;
+    border: 1px solid #000000;
+    border-radius: 6px;
+    padding: 12px 14px;
 }
 
-fieldset label { display: block; font-weight: normal; margin: 4px 0; 
+fieldset label {
+    display: block;
+    font-weight: normal;
+    margin: 4px 0;
 }
 
 input:focus,
 textarea:focus,
 button:focus {
-  outline: 3px solid #002df4;
-  outline-offset: 2px;
+    outline: 3px solid #002df4;
+    outline-offset: 2px;
 }
 
-.hint { display: block; color: #595959; font-size: 0.9em; }
+.hint {
+    display: block;
+    color: #595959;
+    font-size: 0.9em;
+}
 
-button[type="submit"] { background: #0b3d91; color: #ffffff; }
-button[type="reset"]  { background: #dfdfdf; color: #1a1a1a; }
+button[type="submit"] {
+    background: #0b3d91;
+    color: #ffffff;
+}
+
+button[type="reset"] {
+    background: #dfdfdf;
+    color: #1a1a1a;
+}
 
 /*applying font to all categories not in body assisted by claude ai*/
 
-button, input, textarea { font-family: inherit; }
+button,
+input,
+textarea {
+    font-family: inherit;
+}
 
 /*viewport media css section*/
 @media (max-width: 600px) {
+
     /* show the hamburger button */
     .menu-button {
         display: block;
     }
+
     nav ul {
         display: none;
         flex-direction: column;
         width: 100%;
     }
+
     /*Help with claude ai*/
     /* when JavaScript adds "open", show the links */
     nav ul.open {
         display: flex;
     }
+
     .hero h1 {
         font-size: 32px;
     }
+
     /*css for images on about page makes them fit on mobile devices*/
     .header-img {
+        /*tweak recommendations by claude ai*/
         float: none;
         display: block;
         margin: 0 auto 10px;
         width: 120px;
     }
-    /*makes menu not clip out on right side*/
-    .title{
+
+    /*makes menu not clip out on right side helped by claude ai*/
+    .title {
         font-size: 18px;
     }
-    nav{
+
+    nav {
         flex: 1 1 100%;
         padding: 0px;
     }
-    nav ul{
+
+    nav ul {
         gap: 4px;
     }
-    nav ul.open{
+
+    nav ul.open {
         padding: 12px 0 5px 0;
     }
-    nav ul a{
-        display: block;}
-    
+
+    nav ul a {
+        display: block;
+    }
+
 }
 
 @media (min-width: 900px) {
     nav {
         padding: 20px 60px;
     }
+
     nav ul {
         gap: 30px;
     }
+
     .hero {
         padding: 140px 40px;
     }
+
     .hero h1 {
         font-size: 64px;
     }
+
     .hero p {
         font-size: 22px;
         max-width: 700px;
@@ -578,25 +659,32 @@ button, input, textarea { font-family: inherit; }
     nav {
         padding: 20px 120px;
     }
+
     nav ul a {
         font-size: 18px;
     }
+
     .hero {
         padding: 180px 40px;
     }
+
     .hero h1 {
         font-size: 80px;
     }
+
     .hero p {
         font-size: 24px;
         max-width: 800px;
     }
+
     .button {
         padding: 16px 32px;
         /* bigger buttons */
         font-size: 18px;
     }
+
     .gallery figure {
+        /*helped by claude ai for 6 images side by side on desktops*/
         flex: 0 0 15%;
         max-width: none;
     }
@@ -627,6 +715,8 @@ button, input, textarea { font-family: inherit; }
 /*footer button orientation for smaller screens*/
 
 @media (max-width: 799px) {
+
+    /*tweaks by claude ai*/
     .footer-content ul {
         flex-direction: column;
         gap: 10px;
