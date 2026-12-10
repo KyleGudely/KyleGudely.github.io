@@ -319,7 +319,9 @@ th {
     padding: 12px 15px;
 }
 
-th h2 {
+.table-wrap h2 {
+    background-color: var(--body);
+    color: white;
     text-align: center;
     border: solid black;
     font-size: 36px;
@@ -466,6 +468,10 @@ video {
 .side-img {
     width: 220px;
     border-radius: 8px;
+}
+
+.video h2{
+    text-align: center;
 }
 
 /*claude ai helped formatting this correctly*/
